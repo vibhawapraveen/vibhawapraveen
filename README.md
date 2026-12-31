@@ -1,6 +1,6 @@
 ### Hi, I'm Vibhawa Praveen 👋
 
-Computer Science undergraduate at UCSC & Full-Stack Software Engineer Intern. I build scalable backend systems, microservices, and modern web applications.
+Computer Science undergraduate. I build scalable backend systems, microservices, and modern web applications.
 
 ---
 
