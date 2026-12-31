@@ -1,7 +1,6 @@
 ### Hi, I'm Vibhawa Praveen 👋
 
-Computer Science undergraduate. I build scalable backend systems, microservices, and modern web applications.
-
+Computer Science undergraduate with hands-on industry experience in full-stack software engineering. I design and build scalable backend systems, event-driven microservices, and modern web applications with a focus on clean architecture, data integrity, and performance.
 ---
 
 ### 🛠️ Tech Stack
