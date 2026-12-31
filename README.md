@@ -1,16 +1,33 @@
-## Hi there 👋
+### Hi, I'm Vibhawa Praveen 👋
 
-<!--
-**vibhawapraveen/vibhawapraveen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science undergraduate at UCSC & Full-Stack Software Engineer Intern. I build scalable backend systems, microservices, and modern web applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,py,php,c,cpp,kotlin" />
+</p>
+
+**Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,tailwind,vite,html,css" />
+</p>
+
+**Backend & Databases**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql,rabbitmq,firebase" />
+</p>
+
+**Tools & DevOps**
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,nginx,git,linux,postman,vscode" />
+</p>
+
+---
+
+### 📫 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vibhawapraveen)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vibhawapraveen@gmail.com)
